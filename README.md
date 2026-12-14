@@ -23,8 +23,8 @@ This repository holds the study-level records behind every count, figure and tab
 | Duplicates removed | 320 |
 | Records screened | 1,336 |
 | Full texts assessed | 321 (8 not retrieved) |
-| Studies included | **104** |
-| Study by RQ judgments | 295 (RQ1 = 104, RQ2 = 104, RQ3 = 49, RQ4 = 38) |
+| Studies included | **105** |
+| Study by RQ judgments | 299 (RQ1 = 105, RQ2 = 105, RQ3 = 50, RQ4 = 39) |
 | Reviewers | 3 independent reviewers (R1, R2, R3) plus recorded consensus |
 | Reporting guideline | PRISMA 2020 |
 
@@ -47,10 +47,10 @@ Both workbooks use the same stable study identifiers (`INC-001`, `INC-002`, ...)
 |---|---|---|
 | `README` | | Purpose, scope, code definitions and provenance |
 | `01_Search_PRISMA` | | Exact search string for each database, date filters, record counts, PRISMA selection counts, and the inclusion (IC1 to IC6) and exclusion (EC1 to EC9) criteria |
-| `02_Study_Index` | 104 | One row per included study: title, RQ coverage, RQ4 interpretability substantiation, TECS score and category, overall risk of bias, and short evidence summaries |
-| `03_RQ_Audit` | 295 | One row per study and RQ: Direct or Supporting mapping, R1/R2/R3 audit scores, consensus score, reviewer agreement, extraction confidence, final consensus confidence, page number and supporting quotation |
-| `04_TECS` | 104 | Eight theme scores (T1 to T8, each 0 to 4), RQ subtotals (0 to 8), total TECS (0 to 32), category and reviewer votes |
-| `05_RoB` | 104 | Consensus judgment and R1/R2/R3 votes for each of the eight risk-of-bias domains, plus overall judgments |
+| `02_Study_Index` | 105 | One row per included study: title, RQ coverage, RQ4 interpretability substantiation, TECS score and category, overall risk of bias, and short evidence summaries |
+| `03_RQ_Audit` | 299 | One row per study and RQ: Direct or Supporting mapping, R1/R2/R3 audit scores, consensus score, reviewer agreement, extraction confidence, final consensus confidence, page number and supporting quotation |
+| `04_TECS` | 105 | Eight theme scores (T1 to T8, each 0 to 4), RQ subtotals (0 to 8), total TECS (0 to 32), category and reviewer votes |
+| `05_RoB` | 105 | Consensus judgment and R1/R2/R3 votes for each of the eight risk-of-bias domains, plus overall judgments |
 
 ### Workbook 2: reviewer audit and evidence
 
@@ -59,22 +59,22 @@ Both workbooks use the same stable study identifiers (`INC-001`, `INC-002`, ...)
 | Sheet | Rows | Contents |
 |---|---|---|
 | `README` | | Purpose, scope and reading notes |
-| `Evidence_Master` | 295 | Full evidence record for each study and RQ: theme, mapping strength, evidence summary, page, extracted full-text passage, each reviewer's score and stated basis, agreement and consensus |
-| `Thematic_R1`, `Thematic_R2`, `Thematic_R3` | 295 each | Each reviewer's independent RQ evidence-strength audit with reasoning |
-| `Thematic_Alignment` | 295 | The three audit scores side by side with agreement and consensus |
-| `RoB_R1`, `RoB_R2`, `RoB_R3` | 104 each | Each reviewer's independent judgment and evidence basis for all eight risk-of-bias domains, with an overall judgment and rationale |
-| `RoB_Alignment` | 104 | The three risk-of-bias ratings side by side with consensus and agreement for every domain |
+| `Evidence_Master` | 299 | Full evidence record for each study and RQ: theme, mapping strength, evidence summary, page, extracted full-text passage, each reviewer's score and stated basis, agreement and consensus |
+| `Thematic_R1`, `Thematic_R2`, `Thematic_R3` | 299 each | Each reviewer's independent RQ evidence-strength audit with reasoning |
+| `Thematic_Alignment` | 299 | The three audit scores side by side with agreement and consensus |
+| `RoB_R1`, `RoB_R2`, `RoB_R3` | 105 each | Each reviewer's independent judgment and evidence basis for all eight risk-of-bias domains, with an overall judgment and rationale |
+| `RoB_Alignment` | 105 | The three risk-of-bias ratings side by side with consensus and agreement for every domain |
 | `Codebook` | | Operational criteria for the evidence audit (A1 to A4) and the eight risk-of-bias domains |
-| `TECS_All_Papers` | 104 | Consensus TECS theme scores, RQ subtotals, total and classification |
-| `TECS_Reviewer_Scores` | 312 | Each reviewer's TECS ratings for each study |
-| `TECS_Evidence` | 832 | Theme-level evidence summaries, page numbers, extracted passages and reviewer justifications for T1 to T8 |
+| `TECS_All_Papers` | 105 | Consensus TECS theme scores, RQ subtotals, total and classification |
+| `TECS_Reviewer_Scores` | 315 | Each reviewer's TECS ratings for each study |
+| `TECS_Evidence` | 840 | Theme-level evidence summaries, page numbers, extracted passages and reviewer justifications for T1 to T8 |
 | `TECS_Codebook` | | Definitions and scoring anchors for the eight TECS themes |
 
 ## Assessment frameworks
 
 The review uses three separate instruments, and they measure different things. A high TECS score does not mean low risk of bias, and the reverse holds too.
 
-**1. Evidence-strength audit (1 to 3).** For each study and RQ, three reviewers rated the extracted evidence as 1 Limited, 2 Adequate or 3 Strong. The median gives the consensus score, which maps to the final confidence category: 3 High, 2 Moderate, 1 Low. Across the 295 judgments this produced 211 High, 63 Moderate and 21 Low.
+**1. Evidence-strength audit (1 to 3).** For each study and RQ, three reviewers rated the extracted evidence as 1 Limited, 2 Adequate or 3 Strong. The median gives the consensus score, which maps to the final confidence category: 3 High, 2 Moderate, 1 Low. Across the 295 judgments this produced 213 High, 64 Moderate and 22 Low.
 
 **2. Thematic Evidence Contribution Score (TECS, 0 to 32).** This score measures how much a study contributes to each theme. It does not measure study quality.
 
@@ -104,7 +104,7 @@ Each theme is scored 0 to 4. RQ1 = T1 + T2, RQ2 = T3 + T4, RQ3 = T5 + T6, RQ4 = 
 | RoB7 | Interpretability evidence (only for RQ4-mapped studies) |
 | RoB8 | Selective reporting and conclusion bias |
 
-Codes: `L` Low, `SC` Some concerns, `H` High, `NA` not applicable. Overall consensus: 20 Low, 80 Some concerns, 4 High.
+Codes: `L` Low, `SC` Some concerns, `H` High, `NA` not applicable. Overall consensus: 20 Low, 81 Some concerns, 4 High.
 
 ## License
 
